@@ -1,0 +1,12 @@
+NAME:
+Sliced Chicken And Pea Stew
+
+INGREDIENTS:
+chicken(1)
+pea(1)
+
+COOKING STEPs:
+1. Cut a chicken into slices.
+2. Place the chicken slices and pea in a pot.
+3. Cook the ingredients in the pot for 3 timesteps.
+4. Fill a dish with the stew from the pot and serve.

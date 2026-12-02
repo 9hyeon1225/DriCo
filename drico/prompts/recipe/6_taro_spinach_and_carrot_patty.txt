@@ -1,0 +1,15 @@
+NAME:
+Taro Spinach And Carrot Patty
+
+INGREDIENTS:
+taro(1)
+spinach(1)
+carrot(1)
+
+COOKING STEPs:
+1. Cut the taro into slices.
+2. Place the taro slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled taro slices to a blender and stir for 3 timesteps.
+4. Cut the carrot into slices.
+5. Place the spinach, mashed taro, and carrot slices in the oven and bake for 3 timesteps.
+6. Transfer the patty to a dish and serve.

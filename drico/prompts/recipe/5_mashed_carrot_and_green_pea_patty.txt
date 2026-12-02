@@ -1,0 +1,13 @@
+NAME:
+Mashed Carrot And Green Pea Patty
+
+INGREDIENTS:
+carrot(1)
+green_pea(1)
+
+COOKING STEPs:
+1. Cut the carrot into slices.
+2. Place the carrot slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled carrot slices to a blender and stir for 3 timesteps.
+4. Place the green pea and mashed carrot in the oven and bake for 3 timesteps.
+5. Transfer the patty to a dish and serve.

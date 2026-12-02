@@ -1,0 +1,13 @@
+NAME:
+Mashed Romaine Lettuce And Bean Patty
+
+INGREDIENTS:
+romaine_lettuce(1)
+bean(1)
+
+COOKING STEPs:
+1. Cut the romaine lettuce into slices.
+2. Place the romaine lettuce slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled romaine lettuce slices to a blender and stir for 3 timesteps.
+4. Place the bean and mashed romaine lettuce in the oven and bake for 3 timesteps.
+5. Transfer the patty to a dish and serve.

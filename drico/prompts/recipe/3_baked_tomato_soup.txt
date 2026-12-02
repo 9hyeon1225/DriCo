@@ -1,0 +1,11 @@
+NAME:
+Baked Tomato Soup
+
+INGREDIENTS:
+tomato(1)
+
+COOKING STEPs:
+1. Cut a tomato into slices.
+2. Place the tomato slices in the oven and bake for 3 timesteps.
+3. Transfer the baked tomato slices to a pot and cook for 3 timesteps.
+4. Fill a dish with the soup from the pot and serve.

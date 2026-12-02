@@ -1,0 +1,15 @@
+NAME:
+Broccoli Bean And Carrot Patty
+
+INGREDIENTS:
+broccoli(1)
+bean(1)
+carrot(1)
+
+COOKING STEPs:
+1. Cut the broccoli into slices.
+2. Place the broccoli slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled broccoli slices to a blender and stir for 3 timesteps.
+4. Cut the carrot into slices.
+5. Place the bean, mashed broccoli, and carrot slices in the oven and bake for 3 timesteps.
+6. Transfer the patty to a dish and serve.

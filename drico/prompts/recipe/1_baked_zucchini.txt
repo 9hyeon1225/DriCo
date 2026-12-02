@@ -1,0 +1,10 @@
+NAME:
+Baked Zucchini
+
+INGREDIENTS:
+zucchini(1)
+
+COOKING STEPs:
+1. Pick up a zucchini.
+2. Place the zucchini in the oven and bake for 3 timesteps.
+3. Take the baked zucchini out of the oven and serve it.

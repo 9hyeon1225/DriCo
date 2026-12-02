@@ -1,0 +1,10 @@
+NAME:
+Boiled Eggplant Slices
+
+INGREDIENTS:
+eggplant(1)
+
+COOKING STEPs:
+1. Cut a eggplant into slices.
+2. Place the eggplant slices into the pot and cook for 3 timesteps.
+3. Take the boiled eggplant slices out of the pot and serve.

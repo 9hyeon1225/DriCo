@@ -1,0 +1,12 @@
+NAME:
+Sliced Broccoli And Mashed Tofu Stew
+
+INGREDIENTS:
+broccoli(1)
+tofu(1)
+
+COOKING STEPs:
+1. Cut a broccoli into slices.
+2. Place the tofu in a blender and stir for 3 timesteps.
+3. Place the broccoli slices and mashed tofu in a pot and cook for 3 timesteps.
+4. Fill a dish with the stew from the pot and serve.

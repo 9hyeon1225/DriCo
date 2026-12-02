@@ -1,0 +1,12 @@
+NAME:
+Sliced Cauliflower And Green Pea Stew
+
+INGREDIENTS:
+cauliflower(1)
+green_pea(1)
+
+COOKING STEPs:
+1. Cut a cauliflower into slices.
+2. Place the cauliflower slices and green pea in a pot.
+3. Cook the ingredients in the pot for 3 timesteps.
+4. Fill a dish with the stew from the pot and serve.

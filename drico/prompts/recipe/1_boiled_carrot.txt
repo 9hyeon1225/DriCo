@@ -1,0 +1,10 @@
+NAME:
+Boiled Carrot
+
+INGREDIENTS:
+carrot(1)
+
+COOKING STEPs:
+1. Pick up a carrot.
+2. Place the carrot in the pot and cook for 3 timesteps.
+3. Take the boiled carrot out of the pot and serve it.

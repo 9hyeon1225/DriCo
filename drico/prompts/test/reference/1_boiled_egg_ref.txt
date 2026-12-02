@@ -1,0 +1,33 @@
+{
+    "reference_1": {
+        "agent_0": [
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "pickup(egg, counter)",
+            "put_obj_in_utensil(pot0)",
+            "cook(pot0)",
+            "wait(1)",
+            "wait(1)",
+            "pickup(boiled_egg, pot0)",
+            "deliver_soup()"
+        ],
+        "agent_1": [
+            "pickup(egg, ingredient_dispenser)",
+            "place_obj_on_counter()",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)"
+        ]
+    }
+}

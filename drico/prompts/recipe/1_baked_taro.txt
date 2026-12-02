@@ -1,0 +1,10 @@
+NAME:
+Baked Taro
+
+INGREDIENTS:
+taro(1)
+
+COOKING STEPs:
+1. Pick up a taro.
+2. Place the taro in the oven and bake for 3 timesteps.
+3. Take the baked taro out of the oven and serve it.

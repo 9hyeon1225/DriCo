@@ -1,0 +1,11 @@
+NAME:
+Baked Eggplant Soup
+
+INGREDIENTS:
+eggplant(1)
+
+COOKING STEPs:
+1. Cut a eggplant into slices.
+2. Place the eggplant slices in the oven and bake for 3 timesteps.
+3. Transfer the baked eggplant slices to a pot and cook for 3 timesteps.
+4. Fill a dish with the soup from the pot and serve.

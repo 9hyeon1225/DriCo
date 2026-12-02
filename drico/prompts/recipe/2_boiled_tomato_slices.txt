@@ -1,0 +1,10 @@
+NAME:
+Boiled Tomato Slices
+
+INGREDIENTS:
+tomato(1)
+
+COOKING STEPs:
+1. Cut a tomato into slices.
+2. Place the tomato slices into the pot and cook for 3 timesteps.
+3. Take the boiled tomato slices out of the pot and serve.

@@ -1,0 +1,10 @@
+NAME:
+Boiled Taro
+
+INGREDIENTS:
+taro(1)
+
+COOKING STEPs:
+1. Pick up a taro.
+2. Place the taro in the pot and cook for 3 timesteps.
+3. Take the boiled taro out of the pot and serve it.

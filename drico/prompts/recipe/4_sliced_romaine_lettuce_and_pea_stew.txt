@@ -1,0 +1,12 @@
+NAME:
+Sliced Romaine Lettuce And Pea Stew
+
+INGREDIENTS:
+romaine_lettuce(1)
+pea(1)
+
+COOKING STEPs:
+1. Cut a romaine lettuce into slices.
+2. Place the romaine lettuce slices and pea in a pot.
+3. Cook the ingredients in the pot for 3 timesteps.
+4. Fill a dish with the stew from the pot and serve.

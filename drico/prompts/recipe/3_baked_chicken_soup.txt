@@ -1,0 +1,11 @@
+NAME:
+Baked Chicken Soup
+
+INGREDIENTS:
+chicken(1)
+
+COOKING STEPs:
+1. Cut a chicken into slices.
+2. Place the chicken slices in the oven and bake for 3 timesteps.
+3. Transfer the baked chicken slices to a pot and cook for 3 timesteps.
+4. Fill a dish with the soup from the pot and serve.

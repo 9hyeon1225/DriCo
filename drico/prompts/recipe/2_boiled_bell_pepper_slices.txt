@@ -1,0 +1,10 @@
+NAME:
+Boiled Bell Pepper Slices
+
+INGREDIENTS:
+bell_pepper(1)
+
+COOKING STEPs:
+1. Cut a bell pepper into slices.
+2. Place the bell pepper slices into the pot and cook for 3 timesteps.
+3. Take the boiled bell pepper slices out of the pot and serve.

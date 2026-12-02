@@ -1,0 +1,10 @@
+NAME:
+Baked Tomato
+
+INGREDIENTS:
+tomato(1)
+
+COOKING STEPs:
+1. Pick up a tomato.
+2. Place the tomato in the oven and bake for 3 timesteps.
+3. Take the baked tomato out of the oven and serve it.

@@ -1,0 +1,10 @@
+NAME:
+Boiled Chicken Slices
+
+INGREDIENTS:
+chicken(1)
+
+COOKING STEPs:
+1. Cut a chicken into slices.
+2. Place the chicken slices into the pot and cook for 3 timesteps.
+3. Take the boiled chicken slices out of the pot and serve.

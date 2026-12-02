@@ -1,0 +1,15 @@
+NAME:
+Carrot Chickpea And Onion Patty
+
+INGREDIENTS:
+carrot(1)
+chickpea(1)
+onion(1)
+
+COOKING STEPs:
+1. Cut the carrot into slices.
+2. Place the carrot slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled carrot slices to a blender and stir for 3 timesteps.
+4. Cut the onion into slices.
+5. Place the chickpea, mashed carrot, and onion slices in the oven and bake for 3 timesteps.
+6. Transfer the patty to a dish and serve.

@@ -1,0 +1,15 @@
+NAME:
+Sweet Potato Green Pea And Eggplant Patty
+
+INGREDIENTS:
+sweet_potato(1)
+green_pea(1)
+eggplant(1)
+
+COOKING STEPs:
+1. Cut the sweet potato into slices.
+2. Place the sweet potato slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled sweet potato slices to a blender and stir for 3 timesteps.
+4. Cut the eggplant into slices.
+5. Place the green pea, mashed sweet potato, and eggplant slices in the oven and bake for 3 timesteps.
+6. Transfer the patty to a dish and serve.

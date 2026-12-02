@@ -1,0 +1,15 @@
+NAME:
+Taro Pea And Bell Pepper Patty
+
+INGREDIENTS:
+taro(1)
+pea(1)
+bell_pepper(1)
+
+COOKING STEPs:
+1. Cut the taro into slices.
+2. Place the taro slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled taro slices to a blender and stir for 3 timesteps.
+4. Cut the bell pepper into slices.
+5. Place the pea, mashed taro, and bell pepper slices in the oven and bake for 3 timesteps.
+6. Transfer the patty to a dish and serve.

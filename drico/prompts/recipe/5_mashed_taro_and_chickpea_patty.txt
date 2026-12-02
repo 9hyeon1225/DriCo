@@ -1,0 +1,13 @@
+NAME:
+Mashed Taro And Chickpea Patty
+
+INGREDIENTS:
+taro(1)
+chickpea(1)
+
+COOKING STEPs:
+1. Cut the taro into slices.
+2. Place the taro slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled taro slices to a blender and stir for 3 timesteps.
+4. Place the chickpea and mashed taro in the oven and bake for 3 timesteps.
+5. Transfer the patty to a dish and serve.

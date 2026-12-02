@@ -1,0 +1,15 @@
+NAME:
+Potato Chickpea And Bell Pepper Patty
+
+INGREDIENTS:
+potato(1)
+chickpea(1)
+bell_pepper(1)
+
+COOKING STEPs:
+1. Cut the potato into slices.
+2. Place the potato slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled potato slices to a blender and stir for 3 timesteps.
+4. Cut the bell pepper into slices.
+5. Place the chickpea, mashed potato, and bell pepper slices in the oven and bake for 3 timesteps.
+6. Transfer the patty to a dish and serve.

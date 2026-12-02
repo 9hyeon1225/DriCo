@@ -1,0 +1,10 @@
+NAME:
+Boiled Beef Slices
+
+INGREDIENTS:
+beef(1)
+
+COOKING STEPs:
+1. Cut a beef into slices.
+2. Place the beef slices into the pot and cook for 3 timesteps.
+3. Take the boiled beef slices out of the pot and serve.

@@ -1,0 +1,15 @@
+NAME:
+Zucchini Lentil And Mushroom Patty
+
+INGREDIENTS:
+zucchini(1)
+lentil(1)
+mushroom(1)
+
+COOKING STEPs:
+1. Cut the zucchini into slices.
+2. Place the zucchini slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled zucchini slices to a blender and stir for 3 timesteps.
+4. Cut the mushroom into slices.
+5. Place the lentil, mashed zucchini, and mushroom slices in the oven and bake for 3 timesteps.
+6. Transfer the patty to a dish and serve.

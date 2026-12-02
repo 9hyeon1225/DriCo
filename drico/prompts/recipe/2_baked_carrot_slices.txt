@@ -1,0 +1,10 @@
+NAME:
+Baked Carrot Slices
+
+INGREDIENTS:
+carrot(1)
+
+COOKING STEPs:
+1. Cut a carrot into slices.
+2. Place the carrot slices into the oven and bake for 3 timesteps.
+3. Take the baked carrot slices out of the oven and serve.

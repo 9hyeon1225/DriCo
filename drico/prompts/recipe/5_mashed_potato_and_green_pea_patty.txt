@@ -1,0 +1,13 @@
+NAME:
+Mashed Potato And Green Pea Patty
+
+INGREDIENTS:
+potato(1)
+green_pea(1)
+
+COOKING STEPs:
+1. Cut the potato into slices.
+2. Place the potato slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled potato slices to a blender and stir for 3 timesteps.
+4. Place the green pea and mashed potato in the oven and bake for 3 timesteps.
+5. Transfer the patty to a dish and serve.

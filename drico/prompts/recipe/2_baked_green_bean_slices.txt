@@ -1,0 +1,10 @@
+NAME:
+Baked Green Bean Slices
+
+INGREDIENTS:
+green_bean(1)
+
+COOKING STEPs:
+1. Cut a green bean into slices.
+2. Place the green bean slices into the oven and bake for 3 timesteps.
+3. Take the baked green bean slices out of the oven and serve.

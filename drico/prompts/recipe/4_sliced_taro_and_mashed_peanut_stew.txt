@@ -1,0 +1,12 @@
+NAME:
+Sliced Taro And Mashed Peanut Stew
+
+INGREDIENTS:
+taro(1)
+peanut(1)
+
+COOKING STEPs:
+1. Cut a taro into slices.
+2. Place the peanut in a blender and stir for 3 timesteps.
+3. Place the taro slices and mashed peanut in a pot and cook for 3 timesteps.
+4. Fill a dish with the stew from the pot and serve.

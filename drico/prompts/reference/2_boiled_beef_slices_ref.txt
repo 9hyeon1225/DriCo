@@ -1,0 +1,46 @@
+{
+    "reference_1": {
+        "agent_0": [
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "pickup(beef_slices, counter)",
+            "put_obj_in_utensil(pot0)",
+            "cook(pot0)",
+            "wait(1)",
+            "wait(1)",
+            "pickup(boiled_beef_slices, pot0)",
+            "deliver_soup()"
+        ],
+        "agent_1": [
+            "pickup(beef, ingredient_dispenser)",
+            "put_obj_in_utensil(chopping_board0)",
+            "cut(chopping_board0)",
+            "wait(1)",
+            "wait(1)",
+            "pickup(beef_slices, chopping_board0)",
+            "place_obj_on_counter()",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)",
+            "wait(1)"
+        ]
+    }
+}

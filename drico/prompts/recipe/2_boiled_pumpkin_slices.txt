@@ -1,0 +1,10 @@
+NAME:
+Boiled Pumpkin Slices
+
+INGREDIENTS:
+pumpkin(1)
+
+COOKING STEPs:
+1. Cut a pumpkin into slices.
+2. Place the pumpkin slices into the pot and cook for 3 timesteps.
+3. Take the boiled pumpkin slices out of the pot and serve.

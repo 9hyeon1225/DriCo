@@ -1,0 +1,422 @@
+{
+  "total_timestamp": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "total_score": 20,
+  "total_order_finished": [
+    "baked_bell_pepper"
+  ],
+  "events": [
+    {
+      "t": 0,
+      "map": "X       X       O       C       I       X       X       \n\nX                                       ↑0      X       \n\nX               X       X       X               X       \n\nX       ↑1                                      S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "↑"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 0
+    },
+    {
+      "t": 1,
+      "map": "X       X       O       C       I       X       X       \n\nX                                       ↑0      X       \n\nX       ↑1      X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "↑"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 0
+    },
+    {
+      "t": 2,
+      "map": "X       X       O       C       I       X       X       \n\nX       ↑1                              ↑0      X       \n\nX               X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "→"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 0
+    },
+    {
+      "t": 3,
+      "map": "X       X       O       C       I       X       X       \n\nX               →1                      ↑0      X       \n\nX               X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "→"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 0
+    },
+    {
+      "t": 4,
+      "map": "X       X       O       C       I       X       X       \n\nX                       →1              ↑0      X       \n\nX               X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "→"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 0
+    },
+    {
+      "t": 5,
+      "map": "X       X       O       C       I       X       X       \n\nX                               →1      ↑0      X       \n\nX               X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "↑"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 0
+    },
+    {
+      "t": 6,
+      "map": "X       X       O       C       I       X       X       \n\nX                               ↑1      ↑0      X       \n\nX               X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "interact"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 7,
+      "map": "X       X       O       C       I       X       X       \n\nX                               ↑1b     ↑0      X       \n\nX               X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "↓"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 8,
+      "map": "X       X       O       C       I       X       X       \n\nX                               ↓1b     ↑0      X       \n\nX               X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "interact"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 9,
+      "map": "X       X       O       C       I       X       X       \n\nX                               ↓1      ↑0      X       \n\nX               X       X       Xb              X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "↓",
+        "stay"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 10,
+      "map": "X       X       O       C       I       X       X       \n\nX                               ↓1              X       \n\nX               X       X       Xb      ↓0      X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "←",
+        "←"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 11,
+      "map": "X       X       O       C       I       X       X       \n\nX                       ←1                      X       \n\nX               X       X       Xb      ←0      X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "interact",
+        "←"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 12,
+      "map": "X       X       O       C       I       X       X       \n\nX               ←1                              X       \n\nX               X       X       X       ←0b     X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "↑",
+        "←"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 13,
+      "map": "X       X       O       C       I       X       X       \n\nX       ←1                              ↑0b     X       \n\nX               X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "←",
+        "↓"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 14,
+      "map": "X       X       O       C       I       X       X       \n\nX                               ←0b             X       \n\nX       ↓1      X       X       X               X       \n\nX                                               S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "←",
+        "↓"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 15,
+      "map": "X       X       O       C       I       X       X       \n\nX                       ←0b                     X       \n\nX               X       X       X               X       \n\nX       ↓1                                      S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "←",
+        "→"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 16,
+      "map": "X       X       O       C       I       X       X       \n\nX               ←0b                             X       \n\nX               X       X       X               X       \n\nX               →1                              S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "↑",
+        "→"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 17,
+      "map": "X       X       O       C       I       X       X       \n\nX               ↑0b                             X       \n\nX               X       X       X               X       \n\nX                       →1                      S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "interact",
+        "→"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 1
+    },
+    {
+      "t": 18,
+      "map": "X       X       O-      C       I       X       X       \n\nX               ↑0                              X       \n\nX               X       X       X               X       \n\nX                               →1              S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "interact",
+        "↓"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 19,
+      "map": "X       X       O1      C       I       X       X       \n\nX               ↑0                              X       \n\nX               X       X       X               X       \n\nX                               ↓1              S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "interact"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 20,
+      "map": "X       X       O2      C       I       X       X       \n\nX               ↑0                              X       \n\nX               X       X       X               X       \n\nX                               ↓1d             S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "stay",
+        "↑"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 21,
+      "map": "X       X       O3      C       I       X       X       \n\nX               ↑0                              X       \n\nX               X       X       X               X       \n\nX                               ↑1d             S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "interact",
+        "interact"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 22,
+      "map": "X       X       O       C       I       X       X       \n\nX               ↑0b                             X       \n\nX               X       X       Xd              X       \n\nX                               ↑1              S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "→",
+        "stay"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 23,
+      "map": "X       X       O       C       I       X       X       \n\nX                       →0b                     X       \n\nX               X       X       Xd              X       \n\nX                               ↑1              S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "→",
+        "↓"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 24,
+      "map": "X       X       O       C       I       X       X       \n\nX                               →0b             X       \n\nX               X       X       Xd              X       \n\nX                               ↓1              S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "→",
+        "interact"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 25,
+      "map": "X       X       O       C       I       X       X       \n\nX                                       →0b     X       \n\nX               X       X       Xd              X       \n\nX                               ↓1d             S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "↓",
+        "stay"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 26,
+      "map": "X       X       O       C       I       X       X       \n\nX                                               X       \n\nX               X       X       Xd      ↓0b     X       \n\nX                               ↓1d             S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "↓",
+        "stay"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 27,
+      "map": "X       X       O       C       I       X       X       \n\nX                                               X       \n\nX               X       X       Xd              X       \n\nX                               ↓1d     ↓0b     S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "→",
+        "stay"
+      ],
+      "reward": 0,
+      "done": false,
+      "milestones_done_so_far": 2
+    },
+    {
+      "t": 28,
+      "map": "X       X       O       C       I       X       X       \n\nX                                               X       \n\nX               X       X       Xd              X       \n\nX                               ↓1d     →0b     S       \n\nX       X       B       P       D       X       X       \n\n",
+      "joint_action": [
+        "interact",
+        "stay"
+      ],
+      "reward": 20,
+      "done": false,
+      "milestones_done_so_far": 3
+    }
+  ],
+  "milestones": [
+    {
+      "step_idx": 1,
+      "type": "pickup_ingredient",
+      "raw_text": "Pick up a bell pepper.",
+      "match_prefixes": [
+        "pickup"
+      ]
+    },
+    {
+      "step_idx": 2,
+      "type": "bake",
+      "raw_text": "Place the bell pepper in the oven and bake for 3 timesteps.",
+      "match_prefixes": [
+        "bake"
+      ]
+    },
+    {
+      "step_idx": 3,
+      "type": "deliver",
+      "raw_text": "Take the baked bell pepper out of the oven and serve it.",
+      "match_prefixes": [
+        "deliver"
+      ]
+    }
+  ],
+  "milestone_completion_log": [
+    {
+      "t": 6,
+      "milestone_idx": 0,
+      "step_idx": 1,
+      "type": "pickup_ingredient",
+      "raw_text": "Pick up a bell pepper.",
+      "ml_action": "pickup(bell_pepper, ingredient_dispenser)"
+    },
+    {
+      "t": 18,
+      "milestone_idx": 1,
+      "step_idx": 2,
+      "type": "bake",
+      "raw_text": "Place the bell pepper in the oven and bake for 3 timesteps.",
+      "ml_action": "bake(oven0)"
+    },
+    {
+      "t": 28,
+      "milestone_idx": 2,
+      "step_idx": 3,
+      "type": "deliver",
+      "raw_text": "Take the baked bell pepper out of the oven and serve it.",
+      "ml_action": "deliver_soup()"
+    }
+  ],
+  "progress_completeness": 1.0,
+  "first_reward_t": 28,
+  "success": true,
+  "terminated_reason": "success",
+  "stall_count_at_end": 0,
+  "n_milestones": 3,
+  "n_milestones_completed": 3,
+  "completed_mask": [
+    true,
+    true,
+    true
+  ]
+}

@@ -1,0 +1,15 @@
+NAME:
+Romaine Lettuce Bean And Eggplant Patty
+
+INGREDIENTS:
+romaine_lettuce(1)
+bean(1)
+eggplant(1)
+
+COOKING STEPs:
+1. Cut the romaine lettuce into slices.
+2. Place the romaine lettuce slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled romaine lettuce slices to a blender and stir for 3 timesteps.
+4. Cut the eggplant into slices.
+5. Place the bean, mashed romaine lettuce, and eggplant slices in the oven and bake for 3 timesteps.
+6. Transfer the patty to a dish and serve.

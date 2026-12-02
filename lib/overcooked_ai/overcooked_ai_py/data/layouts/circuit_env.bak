@@ -1,0 +1,861 @@
+{
+    "grid": """XXOCX
+I   X
+X2 1X
+X   P
+XBDSX""",
+    "start_order_list": ['apple'],
+    "order_probability": {
+        'onion_soup': 1
+    },
+    "utensils": {
+        'pot': {
+            'symbol': 'P',
+            'operation': 'cook'
+        },
+        'chopping_board': {
+            'symbol': 'C',
+            'operation': 'cut'
+        },
+        'oven': {
+            'symbol': 'O',
+            'operation': 'bake'
+        },
+        'blender': {
+            'symbol': 'B',
+            'operation': 'stir'
+        },
+        'none': {
+            'symbol': 'N',
+            'operation': 'none'
+        }
+    },
+    "cook_time": 3,
+    "num_items_for_soup": 3,
+    "delivery_reward": 20,
+    "rew_shaping_params": None,
+    "ingredients": ['apple', 'carrot', 'onion', 'potato', 'tofu', 'bell_pepper', 'sweet_potato', 'egg', 'mushroom', 'pumpkin', 'corn', 'green_bean', 'lentil', 'eggplant', 'chickpea', 'zucchini', 'beef', 'peanut', 'chicken', 'spinach', 'coconut', 'broccoli', 'bean', 'cauliflower', 'pea', 'romaine_lettuce', 'tomato', 'taro', 'green_pea'],
+    "recipes": {
+        'pot': {
+            'boiled_egg': {
+                'recipe': ['egg'],
+                'cook_time': 3
+            },
+            'boiled_mushroom': {
+                'recipe': ['mushroom'],
+                'cook_time': 3
+            },
+            'boiled_sweet_potato': {
+                'recipe': ['sweet_potato'],
+                'cook_time': 3
+            },
+            'boiled_corn_slices': {
+                'recipe': ['corn_slices'],
+                'cook_time': 3
+            },
+            'boiled_green_bean_slices': {
+                'recipe': ['green_bean_slices'],
+                'cook_time': 3
+            },
+            'boiled_potato_slices': {
+                'recipe': ['potato_slices'],
+                'cook_time': 3
+            },
+            'baked_bell_pepper_soup': {
+                'recipe': ['baked_bell_pepper_slices'],
+                'cook_time': 3
+            },
+            'baked_carrot_soup': {
+                'recipe': ['baked_carrot_slices'],
+                'cook_time': 3
+            },
+            'baked_mushroom_soup': {
+                'recipe': ['baked_mushroom_slices'],
+                'cook_time': 3
+            },
+            'baked_potato_soup': {
+                'recipe': ['baked_potato_slices'],
+                'cook_time': 3
+            },
+            'baked_pumpkin_soup': {
+                'recipe': ['baked_pumpkin_slices'],
+                'cook_time': 3
+            },
+            'sliced_bell_pepper_and_corn_stew': {
+                'recipe': ['bell_pepper_slices', 'corn'],
+                'cook_time': 3
+            },
+            'sliced_bell_pepper_and_lentil_stew': {
+                'recipe': ['bell_pepper_slices', 'lentil'],
+                'cook_time': 3
+            },
+            'sliced_eggplant_and_chickpea_stew': {
+                'recipe': ['eggplant_slices', 'chickpea'],
+                'cook_time': 3
+            },
+            'sliced_pumpkin_and_chickpea_stew': {
+                'recipe': ['pumpkin_slices', 'chickpea'],
+                'cook_time': 3
+            },
+            'sliced_zucchini_and_chickpea_stew': {
+                'recipe': ['zucchini_slices', 'chickpea'],
+                'cook_time': 3
+            },
+            'sliced_beef_and_mashed_peanut_stew': {
+                'recipe': ['beef_slices', 'mashed_peanut'],
+                'cook_time': 3
+            },
+            'sliced_carrot_and_mashed_tofu_stew': {
+                'recipe': ['carrot_slices', 'mashed_tofu'],
+                'cook_time': 3
+            },
+            'sliced_chicken_and_mashed_spinach_stew': {
+                'recipe': ['chicken_slices', 'mashed_spinach'],
+                'cook_time': 3
+            },
+            'sliced_eggplant_and_mashed_chickpea_stew': {
+                'recipe': ['eggplant_slices', 'mashed_chickpea'],
+                'cook_time': 3
+            },
+            'sliced_sweet_potato_and_mashed_coconut_stew': {
+                'recipe': ['sweet_potato_slices', 'mashed_coconut'],
+                'cook_time': 3
+            },
+            'boiled_broccoli_slices': {
+                'recipe': ['broccoli_slices'],
+                'cook_time': 3
+            },
+            'boiled_carrot_slices': {
+                'recipe': ['carrot_slices'],
+                'cook_time': 3
+            },
+            'boiled_cauliflower_slices': {
+                'recipe': ['cauliflower_slices'],
+                'cook_time': 3
+            },
+            'boiled_romaine_lettuce_slices': {
+                'recipe': ['romaine_lettuce_slices'],
+                'cook_time': 3
+            },
+            'boiled_sweet_potato_slices': {
+                'recipe': ['sweet_potato_slices'],
+                'cook_time': 3
+            },
+            'boiled_taro_slices': {
+                'recipe': ['taro_slices'],
+                'cook_time': 3
+            },
+            'boiled_zucchini_slices': {
+                'recipe': ['zucchini_slices'],
+                'cook_time': 3
+            },
+            'boiled_bell_pepper': {
+                'recipe': ['bell_pepper'],
+                'cook_time': 3
+            },
+            'boiled_eggplant': {
+                'recipe': ['eggplant'],
+                'cook_time': 3
+            },
+            'boiled_tomato': {
+                'recipe': ['tomato'],
+                'cook_time': 3
+            },
+            'boiled_taro': {
+                'recipe': ['taro'],
+                'cook_time': 3
+            },
+            'boiled_carrot': {
+                'recipe': ['carrot'],
+                'cook_time': 3
+            },
+            'boiled_bell_pepper_slices': {
+                'recipe': ['bell_pepper_slices'],
+                'cook_time': 3
+            },
+            'boiled_pumpkin_slices': {
+                'recipe': ['pumpkin_slices'],
+                'cook_time': 3
+            },
+            'boiled_mushroom_slices': {
+                'recipe': ['mushroom_slices'],
+                'cook_time': 3
+            },
+            'boiled_eggplant_slices': {
+                'recipe': ['eggplant_slices'],
+                'cook_time': 3
+            },
+            'boiled_tomato_slices': {
+                'recipe': ['tomato_slices'],
+                'cook_time': 3
+            },
+            'boiled_onion_slices': {
+                'recipe': ['onion_slices'],
+                'cook_time': 3
+            },
+            'boiled_beef_slices': {
+                'recipe': ['beef_slices'],
+                'cook_time': 3
+            },
+            'boiled_chicken_slices': {
+                'recipe': ['chicken_slices'],
+                'cook_time': 3
+            },
+            'baked_eggplant_soup': {
+                'recipe': ['baked_eggplant_slices'],
+                'cook_time': 3
+            },
+            'baked_zucchini_soup': {
+                'recipe': ['baked_zucchini_slices'],
+                'cook_time': 3
+            },
+            'baked_broccoli_soup': {
+                'recipe': ['baked_broccoli_slices'],
+                'cook_time': 3
+            },
+            'baked_cauliflower_soup': {
+                'recipe': ['baked_cauliflower_slices'],
+                'cook_time': 3
+            },
+            'baked_romaine_lettuce_soup': {
+                'recipe': ['baked_romaine_lettuce_slices'],
+                'cook_time': 3
+            },
+            'baked_taro_soup': {
+                'recipe': ['baked_taro_slices'],
+                'cook_time': 3
+            },
+            'baked_tomato_soup': {
+                'recipe': ['baked_tomato_slices'],
+                'cook_time': 3
+            },
+            'baked_sweet_potato_soup': {
+                'recipe': ['baked_sweet_potato_slices'],
+                'cook_time': 3
+            },
+            'baked_onion_soup': {
+                'recipe': ['baked_onion_slices'],
+                'cook_time': 3
+            },
+            'baked_chicken_soup': {
+                'recipe': ['baked_chicken_slices'],
+                'cook_time': 3
+            },
+            'sliced_potato_and_lentil_stew': {
+                'recipe': ['potato_slices', 'lentil'],
+                'cook_time': 3
+            },
+            'sliced_carrot_and_bean_stew': {
+                'recipe': ['carrot_slices', 'bean'],
+                'cook_time': 3
+            },
+            'sliced_mushroom_and_pea_stew': {
+                'recipe': ['mushroom_slices', 'pea'],
+                'cook_time': 3
+            },
+            'sliced_cauliflower_and_green_pea_stew': {
+                'recipe': ['cauliflower_slices', 'green_pea'],
+                'cook_time': 3
+            },
+            'sliced_broccoli_and_chickpea_stew': {
+                'recipe': ['broccoli_slices', 'chickpea'],
+                'cook_time': 3
+            },
+            'sliced_corn_and_chickpea_stew': {
+                'recipe': ['corn_slices', 'chickpea'],
+                'cook_time': 3
+            },
+            'sliced_green_bean_and_lentil_stew': {
+                'recipe': ['green_bean_slices', 'lentil'],
+                'cook_time': 3
+            },
+            'sliced_romaine_lettuce_and_pea_stew': {
+                'recipe': ['romaine_lettuce_slices', 'pea'],
+                'cook_time': 3
+            },
+            'sliced_tomato_and_bean_stew': {
+                'recipe': ['tomato_slices', 'bean'],
+                'cook_time': 3
+            },
+            'sliced_onion_and_chickpea_stew': {
+                'recipe': ['onion_slices', 'chickpea'],
+                'cook_time': 3
+            },
+            'sliced_taro_and_lentil_stew': {
+                'recipe': ['taro_slices', 'lentil'],
+                'cook_time': 3
+            },
+            'sliced_chicken_and_pea_stew': {
+                'recipe': ['chicken_slices', 'pea'],
+                'cook_time': 3
+            },
+            'sliced_beef_and_lentil_stew': {
+                'recipe': ['beef_slices', 'lentil'],
+                'cook_time': 3
+            },
+            'sliced_taro_and_mashed_peanut_stew': {
+                'recipe': ['taro_slices', 'mashed_peanut'],
+                'cook_time': 3
+            },
+            'sliced_zucchini_and_mashed_tofu_stew': {
+                'recipe': ['zucchini_slices', 'mashed_tofu'],
+                'cook_time': 3
+            },
+            'sliced_tomato_and_mashed_spinach_stew': {
+                'recipe': ['tomato_slices', 'mashed_spinach'],
+                'cook_time': 3
+            },
+            'sliced_onion_and_mashed_coconut_stew': {
+                'recipe': ['onion_slices', 'mashed_coconut'],
+                'cook_time': 3
+            },
+            'sliced_romaine_lettuce_and_mashed_peanut_stew': {
+                'recipe': ['romaine_lettuce_slices', 'mashed_peanut'],
+                'cook_time': 3
+            },
+            'sliced_broccoli_and_mashed_tofu_stew': {
+                'recipe': ['broccoli_slices', 'mashed_tofu'],
+                'cook_time': 3
+            },
+            'sliced_mushroom_and_mashed_coconut_stew': {
+                'recipe': ['mushroom_slices', 'mashed_coconut'],
+                'cook_time': 3
+            },
+            'sliced_cauliflower_and_mashed_spinach_stew': {
+                'recipe': ['cauliflower_slices', 'mashed_spinach'],
+                'cook_time': 3
+            }
+        },
+        'chopping_board': {
+            'potato_slices': {
+                'recipe': ['potato'],
+                'cook_time': 3
+            },
+            'pumpkin_slices': {
+                'recipe': ['pumpkin'],
+                'cook_time': 3
+            },
+            'corn_slices': {
+                'recipe': ['corn'],
+                'cook_time': 3
+            },
+            'green_bean_slices': {
+                'recipe': ['green_bean'],
+                'cook_time': 3
+            },
+            'bell_pepper_slices': {
+                'recipe': ['bell_pepper'],
+                'cook_time': 3
+            },
+            'carrot_slices': {
+                'recipe': ['carrot'],
+                'cook_time': 3
+            },
+            'mushroom_slices': {
+                'recipe': ['mushroom'],
+                'cook_time': 3
+            },
+            'eggplant_slices': {
+                'recipe': ['eggplant'],
+                'cook_time': 3
+            },
+            'zucchini_slices': {
+                'recipe': ['zucchini'],
+                'cook_time': 3
+            },
+            'beef_slices': {
+                'recipe': ['beef'],
+                'cook_time': 3
+            },
+            'chicken_slices': {
+                'recipe': ['chicken'],
+                'cook_time': 3
+            },
+            'sweet_potato_slices': {
+                'recipe': ['sweet_potato'],
+                'cook_time': 3
+            },
+            'broccoli_slices': {
+                'recipe': ['broccoli'],
+                'cook_time': 3
+            },
+            'cauliflower_slices': {
+                'recipe': ['cauliflower'],
+                'cook_time': 3
+            },
+            'tomato_slices': {
+                'recipe': ['tomato'],
+                'cook_time': 3
+            },
+            'romaine_lettuce_slices': {
+                'recipe': ['romaine_lettuce'],
+                'cook_time': 3
+            },
+            'taro_slices': {
+                'recipe': ['taro'],
+                'cook_time': 3
+            },
+            'onion_slices': {
+                'recipe': ['onion'],
+                'cook_time': 3
+            }
+        },
+        'oven': {
+            'baked_bell_pepper': {
+                'recipe': ['bell_pepper'],
+                'cook_time': 3
+            },
+            'baked_sweet_potato': {
+                'recipe': ['sweet_potato'],
+                'cook_time': 3
+            },
+            'baked_potato_slices': {
+                'recipe': ['potato_slices'],
+                'cook_time': 3
+            },
+            'baked_pumpkin_slices': {
+                'recipe': ['pumpkin_slices'],
+                'cook_time': 3
+            },
+            'baked_bell_pepper_slices': {
+                'recipe': ['bell_pepper_slices'],
+                'cook_time': 3
+            },
+            'baked_carrot_slices': {
+                'recipe': ['carrot_slices'],
+                'cook_time': 3
+            },
+            'baked_mushroom_slices': {
+                'recipe': ['mushroom_slices'],
+                'cook_time': 3
+            },
+            'mashed_broccoli_and_bean_patty': {
+                'recipe': ['mashed_broccoli', 'bean'],
+                'cook_time': 3
+            },
+            'mashed_carrot_and_chickpea_patty': {
+                'recipe': ['mashed_carrot', 'chickpea'],
+                'cook_time': 3
+            },
+            'mashed_cauliflower_and_lentil_patty': {
+                'recipe': ['mashed_cauliflower', 'lentil'],
+                'cook_time': 3
+            },
+            'mashed_potato_and_pea_patty': {
+                'recipe': ['mashed_potato', 'pea'],
+                'cook_time': 3
+            },
+            'mashed_sweet_potato_and_bean_patty': {
+                'recipe': ['mashed_sweet_potato', 'bean'],
+                'cook_time': 3
+            },
+            'potato_carrot_and_onion_patty': {
+                'recipe': ['mashed_potato', 'onion_slices', 'carrot'],
+                'cook_time': 3
+            },
+            'romaine_lettuce_pea_and_tomato_patty': {
+                'recipe': ['mashed_romaine_lettuce', 'pea', 'tomato_slices'],
+                'cook_time': 3
+            },
+            'sweet_potato_spinach_and_mushroom_patty': {
+                'recipe': ['mashed_sweet_potato', 'spinach', 'mushroom_slices'],
+                'cook_time': 3
+            },
+            'taro_bean_and_bell_pepper_patty': {
+                'recipe': ['mashed_taro', 'bean', 'bell_pepper_slices'],
+                'cook_time': 3
+            },
+            'zucchini_green_pea_and_onion_patty': {
+                'recipe': ['mashed_zucchini', 'green_pea', 'onion_slices'],
+                'cook_time': 3
+            },
+            'baked_eggplant_slices': {
+                'recipe': ['eggplant_slices'],
+                'cook_time': 3
+            },
+            'baked_zucchini_slices': {
+                'recipe': ['zucchini_slices'],
+                'cook_time': 3
+            },
+            'baked_broccoli_slices': {
+                'recipe': ['broccoli_slices'],
+                'cook_time': 3
+            },
+            'baked_cauliflower_slices': {
+                'recipe': ['cauliflower_slices'],
+                'cook_time': 3
+            },
+            'baked_romaine_lettuce_slices': {
+                'recipe': ['romaine_lettuce_slices'],
+                'cook_time': 3
+            },
+            'baked_taro_slices': {
+                'recipe': ['taro_slices'],
+                'cook_time': 3
+            },
+            'baked_tomato_slices': {
+                'recipe': ['tomato_slices'],
+                'cook_time': 3
+            },
+            'baked_sweet_potato_slices': {
+                'recipe': ['sweet_potato_slices'],
+                'cook_time': 3
+            },
+            'baked_onion_slices': {
+                'recipe': ['onion_slices'],
+                'cook_time': 3
+            },
+            'baked_chicken_slices': {
+                'recipe': ['chicken_slices'],
+                'cook_time': 3
+            },
+            'baked_eggplant': {
+                'recipe': ['eggplant'],
+                'cook_time': 3
+            },
+            'baked_zucchini': {
+                'recipe': ['zucchini'],
+                'cook_time': 3
+            },
+            'baked_mushroom': {
+                'recipe': ['mushroom'],
+                'cook_time': 3
+            },
+            'baked_taro': {
+                'recipe': ['taro'],
+                'cook_time': 3
+            },
+            'baked_tomato': {
+                'recipe': ['tomato'],
+                'cook_time': 3
+            },
+            'baked_beef_slices': {
+                'recipe': ['beef_slices'],
+                'cook_time': 3
+            },
+            'baked_corn_slices': {
+                'recipe': ['corn_slices'],
+                'cook_time': 3
+            },
+            'baked_green_bean_slices': {
+                'recipe': ['green_bean_slices'],
+                'cook_time': 3
+            },
+            'mashed_taro_and_chickpea_patty': {
+                'recipe': ['mashed_taro', 'chickpea'],
+                'cook_time': 3
+            },
+            'mashed_zucchini_and_pea_patty': {
+                'recipe': ['mashed_zucchini', 'pea'],
+                'cook_time': 3
+            },
+            'mashed_romaine_lettuce_and_bean_patty': {
+                'recipe': ['mashed_romaine_lettuce', 'bean'],
+                'cook_time': 3
+            },
+            'mashed_carrot_and_green_pea_patty': {
+                'recipe': ['mashed_carrot', 'green_pea'],
+                'cook_time': 3
+            },
+            'mashed_broccoli_and_chickpea_patty': {
+                'recipe': ['mashed_broccoli', 'chickpea'],
+                'cook_time': 3
+            },
+            'mashed_potato_and_lentil_patty': {
+                'recipe': ['mashed_potato', 'lentil'],
+                'cook_time': 3
+            },
+            'mashed_cauliflower_and_pea_patty': {
+                'recipe': ['mashed_cauliflower', 'pea'],
+                'cook_time': 3
+            },
+            'mashed_sweet_potato_and_chickpea_patty': {
+                'recipe': ['mashed_sweet_potato', 'chickpea'],
+                'cook_time': 3
+            },
+            'mashed_taro_and_bean_patty': {
+                'recipe': ['mashed_taro', 'bean'],
+                'cook_time': 3
+            },
+            'mashed_zucchini_and_lentil_patty': {
+                'recipe': ['mashed_zucchini', 'lentil'],
+                'cook_time': 3
+            },
+            'mashed_broccoli_and_green_pea_patty': {
+                'recipe': ['mashed_broccoli', 'green_pea'],
+                'cook_time': 3
+            },
+            'mashed_carrot_and_bean_patty': {
+                'recipe': ['mashed_carrot', 'bean'],
+                'cook_time': 3
+            },
+            'mashed_cauliflower_and_chickpea_patty': {
+                'recipe': ['mashed_cauliflower', 'chickpea'],
+                'cook_time': 3
+            },
+            'mashed_potato_and_green_pea_patty': {
+                'recipe': ['mashed_potato', 'green_pea'],
+                'cook_time': 3
+            },
+            'mashed_sweet_potato_and_lentil_patty': {
+                'recipe': ['mashed_sweet_potato', 'lentil'],
+                'cook_time': 3
+            },
+            'cauliflower_spinach_and_tomato_patty': {
+                'recipe': ['mashed_cauliflower', 'spinach', 'tomato_slices'],
+                'cook_time': 3
+            },
+            'broccoli_bean_and_carrot_patty': {
+                'recipe': ['mashed_broccoli', 'bean', 'carrot_slices'],
+                'cook_time': 3
+            },
+            'taro_pea_and_bell_pepper_patty': {
+                'recipe': ['mashed_taro', 'pea', 'bell_pepper_slices'],
+                'cook_time': 3
+            },
+            'zucchini_lentil_and_mushroom_patty': {
+                'recipe': ['mashed_zucchini', 'lentil', 'mushroom_slices'],
+                'cook_time': 3
+            },
+            'carrot_chickpea_and_onion_patty': {
+                'recipe': ['mashed_carrot', 'chickpea', 'onion_slices'],
+                'cook_time': 3
+            },
+            'sweet_potato_green_pea_and_eggplant_patty': {
+                'recipe': ['mashed_sweet_potato', 'green_pea', 'eggplant_slices'],
+                'cook_time': 3
+            },
+            'broccoli_lentil_and_onion_patty': {
+                'recipe': ['mashed_broccoli', 'lentil', 'onion_slices'],
+                'cook_time': 3
+            },
+            'cauliflower_chickpea_and_tomato_patty': {
+                'recipe': ['mashed_cauliflower', 'chickpea', 'tomato_slices'],
+                'cook_time': 3
+            },
+            'taro_spinach_and_carrot_patty': {
+                'recipe': ['mashed_taro', 'spinach', 'carrot_slices'],
+                'cook_time': 3
+            },
+            'zucchini_bean_and_tomato_patty': {
+                'recipe': ['mashed_zucchini', 'bean', 'tomato_slices'],
+                'cook_time': 3
+            },
+            'carrot_green_pea_and_mushroom_patty': {
+                'recipe': ['mashed_carrot', 'green_pea', 'mushroom_slices'],
+                'cook_time': 3
+            },
+            'potato_chickpea_and_bell_pepper_patty': {
+                'recipe': ['mashed_potato', 'chickpea', 'bell_pepper_slices'],
+                'cook_time': 3
+            },
+            'romaine_lettuce_bean_and_eggplant_patty': {
+                'recipe': ['mashed_romaine_lettuce', 'bean', 'eggplant_slices'],
+                'cook_time': 3
+            }
+        },
+        'blender': {
+            'mashed_peanut': {
+                'recipe': ['peanut'],
+                'cook_time': 3
+            },
+            'mashed_tofu': {
+                'recipe': ['tofu'],
+                'cook_time': 3
+            },
+            'mashed_spinach': {
+                'recipe': ['spinach'],
+                'cook_time': 3
+            },
+            'mashed_chickpea': {
+                'recipe': ['chickpea'],
+                'cook_time': 3
+            },
+            'mashed_coconut': {
+                'recipe': ['coconut'],
+                'cook_time': 3
+            },
+            'mashed_broccoli': {
+                'recipe': ['boiled_broccoli_slices'],
+                'cook_time': 3
+            },
+            'mashed_carrot': {
+                'recipe': ['boiled_carrot_slices'],
+                'cook_time': 3
+            },
+            'mashed_cauliflower': {
+                'recipe': ['boiled_cauliflower_slices'],
+                'cook_time': 3
+            },
+            'mashed_potato': {
+                'recipe': ['boiled_potato_slices'],
+                'cook_time': 3
+            },
+            'mashed_sweet_potato': {
+                'recipe': ['boiled_sweet_potato_slices'],
+                'cook_time': 3
+            },
+            'mashed_potato_and_carrot_mixture': {
+                'recipe': ['boiled_potato_slices', 'carrot'],
+                'cook_time': 3
+            },
+            'mashed_romaine_lettuce': {
+                'recipe': ['boiled_romaine_lettuce_slices'],
+                'cook_time': 3
+            },
+            'mashed_taro': {
+                'recipe': ['boiled_taro_slices'],
+                'cook_time': 3
+            },
+            'mashed_zucchini': {
+                'recipe': ['boiled_zucchini_slices'],
+                'cook_time': 3
+            }
+        },
+        'none': {
+            'apple': {
+                'recipe': ['apple'],
+                'cook_time': 0
+            }
+        }
+    },
+    "need_dish": {
+        'apple': 0,
+        'carrot': 0,
+        'onion': 0,
+        'potato': 0,
+        'tofu': 0,
+        'baked_bell_pepper': 0,
+        'baked_sweet_potato': 0,
+        'boiled_egg': 0,
+        'boiled_mushroom': 0,
+        'boiled_sweet_potato': 0,
+        'baked_potato_slices': 0,
+        'baked_pumpkin_slices': 0,
+        'boiled_corn_slices': 0,
+        'boiled_green_bean_slices': 0,
+        'boiled_potato_slices': 0,
+        'baked_bell_pepper_soup': 1,
+        'baked_carrot_soup': 1,
+        'baked_mushroom_soup': 1,
+        'baked_potato_soup': 1,
+        'baked_pumpkin_soup': 1,
+        'sliced_bell_pepper_and_corn_stew': 1,
+        'sliced_bell_pepper_and_lentil_stew': 1,
+        'sliced_eggplant_and_chickpea_stew': 1,
+        'sliced_pumpkin_and_chickpea_stew': 1,
+        'sliced_zucchini_and_chickpea_stew': 1,
+        'sliced_beef_and_mashed_peanut_stew': 1,
+        'sliced_carrot_and_mashed_tofu_stew': 1,
+        'sliced_chicken_and_mashed_spinach_stew': 1,
+        'sliced_eggplant_and_mashed_chickpea_stew': 1,
+        'sliced_sweet_potato_and_mashed_coconut_stew': 1,
+        'mashed_broccoli_and_bean_patty': 1,
+        'mashed_carrot_and_chickpea_patty': 1,
+        'mashed_cauliflower_and_lentil_patty': 1,
+        'mashed_potato_and_pea_patty': 1,
+        'mashed_sweet_potato_and_bean_patty': 1,
+        'potato_carrot_and_onion_patty': 1,
+        'romaine_lettuce_pea_and_tomato_patty': 1,
+        'sweet_potato_spinach_and_mushroom_patty': 1,
+        'taro_bean_and_bell_pepper_patty': 1,
+        'zucchini_green_pea_and_onion_patty': 1,
+        'baked_eggplant_slices': 0,
+        'baked_zucchini_slices': 0,
+        'baked_broccoli_slices': 0,
+        'baked_cauliflower_slices': 0,
+        'baked_romaine_lettuce_slices': 0,
+        'baked_taro_slices': 0,
+        'baked_tomato_slices': 0,
+        'baked_sweet_potato_slices': 0,
+        'baked_onion_slices': 0,
+        'baked_chicken_slices': 0,
+        'baked_eggplant': 0,
+        'baked_zucchini': 0,
+        'baked_mushroom': 0,
+        'baked_taro': 0,
+        'baked_tomato': 0,
+        'boiled_bell_pepper': 0,
+        'boiled_eggplant': 0,
+        'boiled_tomato': 0,
+        'boiled_taro': 0,
+        'boiled_carrot': 0,
+        'boiled_bell_pepper_slices': 0,
+        'boiled_pumpkin_slices': 0,
+        'boiled_mushroom_slices': 0,
+        'boiled_eggplant_slices': 0,
+        'boiled_tomato_slices': 0,
+        'boiled_onion_slices': 0,
+        'boiled_beef_slices': 0,
+        'boiled_chicken_slices': 0,
+        'baked_bell_pepper_slices': 0,
+        'baked_carrot_slices': 0,
+        'baked_mushroom_slices': 0,
+        'baked_beef_slices': 0,
+        'baked_corn_slices': 0,
+        'baked_green_bean_slices': 0,
+        'baked_eggplant_soup': 1,
+        'baked_zucchini_soup': 1,
+        'baked_broccoli_soup': 1,
+        'baked_cauliflower_soup': 1,
+        'baked_romaine_lettuce_soup': 1,
+        'baked_taro_soup': 1,
+        'baked_tomato_soup': 1,
+        'baked_sweet_potato_soup': 1,
+        'baked_onion_soup': 1,
+        'baked_chicken_soup': 1,
+        'sliced_potato_and_lentil_stew': 1,
+        'sliced_carrot_and_bean_stew': 1,
+        'sliced_mushroom_and_pea_stew': 1,
+        'sliced_cauliflower_and_green_pea_stew': 1,
+        'sliced_broccoli_and_chickpea_stew': 1,
+        'sliced_corn_and_chickpea_stew': 1,
+        'sliced_green_bean_and_lentil_stew': 1,
+        'sliced_romaine_lettuce_and_pea_stew': 1,
+        'sliced_tomato_and_bean_stew': 1,
+        'sliced_onion_and_chickpea_stew': 1,
+        'sliced_taro_and_lentil_stew': 1,
+        'sliced_chicken_and_pea_stew': 1,
+        'sliced_beef_and_lentil_stew': 1,
+        'sliced_taro_and_mashed_peanut_stew': 1,
+        'sliced_zucchini_and_mashed_tofu_stew': 1,
+        'sliced_tomato_and_mashed_spinach_stew': 1,
+        'sliced_onion_and_mashed_coconut_stew': 1,
+        'sliced_romaine_lettuce_and_mashed_peanut_stew': 1,
+        'sliced_broccoli_and_mashed_tofu_stew': 1,
+        'sliced_mushroom_and_mashed_coconut_stew': 1,
+        'sliced_cauliflower_and_mashed_spinach_stew': 1,
+        'mashed_taro_and_chickpea_patty': 1,
+        'mashed_zucchini_and_pea_patty': 1,
+        'mashed_romaine_lettuce_and_bean_patty': 1,
+        'mashed_carrot_and_green_pea_patty': 1,
+        'mashed_broccoli_and_chickpea_patty': 1,
+        'mashed_potato_and_lentil_patty': 1,
+        'mashed_cauliflower_and_pea_patty': 1,
+        'mashed_sweet_potato_and_chickpea_patty': 1,
+        'mashed_taro_and_bean_patty': 1,
+        'mashed_zucchini_and_lentil_patty': 1,
+        'mashed_broccoli_and_green_pea_patty': 1,
+        'mashed_carrot_and_bean_patty': 1,
+        'mashed_cauliflower_and_chickpea_patty': 1,
+        'mashed_potato_and_green_pea_patty': 1,
+        'mashed_sweet_potato_and_lentil_patty': 1,
+        'cauliflower_spinach_and_tomato_patty': 1,
+        'broccoli_bean_and_carrot_patty': 1,
+        'taro_pea_and_bell_pepper_patty': 1,
+        'zucchini_lentil_and_mushroom_patty': 1,
+        'carrot_chickpea_and_onion_patty': 1,
+        'sweet_potato_green_pea_and_eggplant_patty': 1,
+        'broccoli_lentil_and_onion_patty': 1,
+        'cauliflower_chickpea_and_tomato_patty': 1,
+        'taro_spinach_and_carrot_patty': 1,
+        'zucchini_bean_and_tomato_patty': 1,
+        'carrot_green_pea_and_mushroom_patty': 1,
+        'potato_chickpea_and_bell_pepper_patty': 1,
+        'romaine_lettuce_bean_and_eggplant_patty': 1
+    },
+    "start_player_positions": [[3, 2], [1, 2]],
+    "start_player_orientations": [[0, -1], [0, -1]],
+    "utensil_agent0": {},
+    "utensil_agent1": {}
+}

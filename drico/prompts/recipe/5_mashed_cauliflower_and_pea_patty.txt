@@ -1,0 +1,13 @@
+NAME:
+Mashed Cauliflower And Pea Patty
+
+INGREDIENTS:
+cauliflower(1)
+pea(1)
+
+COOKING STEPs:
+1. Cut the cauliflower into slices.
+2. Place the cauliflower slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled cauliflower slices to a blender and stir for 3 timesteps.
+4. Place the pea and mashed cauliflower in the oven and bake for 3 timesteps.
+5. Transfer the patty to a dish and serve.

@@ -1,0 +1,13 @@
+NAME:
+Mashed Sweet Potato And Lentil Patty
+
+INGREDIENTS:
+sweet_potato(1)
+lentil(1)
+
+COOKING STEPs:
+1. Cut the sweet potato into slices.
+2. Place the sweet potato slices in a pot and cook for 3 timesteps.
+3. Transfer the boiled sweet potato slices to a blender and stir for 3 timesteps.
+4. Place the lentil and mashed sweet potato in the oven and bake for 3 timesteps.
+5. Transfer the patty to a dish and serve.

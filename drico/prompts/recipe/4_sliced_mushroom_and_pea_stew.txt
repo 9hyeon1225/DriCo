@@ -1,0 +1,12 @@
+NAME:
+Sliced Mushroom And Pea Stew
+
+INGREDIENTS:
+mushroom(1)
+pea(1)
+
+COOKING STEPs:
+1. Cut a mushroom into slices.
+2. Place the mushroom slices and pea in a pot.
+3. Cook the ingredients in the pot for 3 timesteps.
+4. Fill a dish with the stew from the pot and serve.

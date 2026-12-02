@@ -1,0 +1,10 @@
+NAME:
+Boiled Eggplant
+
+INGREDIENTS:
+eggplant(1)
+
+COOKING STEPs:
+1. Pick up a eggplant.
+2. Place the eggplant in the pot and cook for 3 timesteps.
+3. Take the boiled eggplant out of the pot and serve it.

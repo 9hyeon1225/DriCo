@@ -1,0 +1,11 @@
+NAME:
+Baked Romaine Lettuce Soup
+
+INGREDIENTS:
+romaine_lettuce(1)
+
+COOKING STEPs:
+1. Cut a romaine lettuce into slices.
+2. Place the romaine lettuce slices in the oven and bake for 3 timesteps.
+3. Transfer the baked romaine lettuce slices to a pot and cook for 3 timesteps.
+4. Fill a dish with the soup from the pot and serve.

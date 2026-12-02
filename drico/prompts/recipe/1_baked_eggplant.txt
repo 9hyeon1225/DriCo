@@ -1,0 +1,10 @@
+NAME:
+Baked Eggplant
+
+INGREDIENTS:
+eggplant(1)
+
+COOKING STEPs:
+1. Pick up a eggplant.
+2. Place the eggplant in the oven and bake for 3 timesteps.
+3. Take the baked eggplant out of the oven and serve it.
