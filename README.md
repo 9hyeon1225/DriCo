@@ -1,5 +1,10 @@
 # DriCo: Planner / Actor / Coordinator
 
+**Learning Coordination from Drift in LLM-Based Multi-Agent Systems** (AAAI 2027)
+Sangeun Park\*, Guhyeon Kang\*, Minhae Kwon — Sungkyunkwan University (\*Equal contribution)
+
+[🌐 Project Page](https://9hyeon1225.github.io/DriCo/) · [🤗 Dataset](https://huggingface.co/datasets/guhyeon1225/DriCo)
+
 <img src="Figure/framework.png" width=1200>
 
 A three-LoRA-adapter system for cooperative cooking. A single base model
@@ -24,14 +29,20 @@ HuggingFace into the right folders, and run evaluation.
 
 ```bash
 # 1) Clone the project
-unzip DriCo.zip
+git clone https://github.com/9hyeon1225/DriCo.git
+cd DriCo
 
 # 2) Install dependencies
 pip install -r requirements.txt        # if a requirements file exists
 # (or install torch / transformers / peft / overcooked_ai / wandb manually)
 
-# 3) (Optional) pull the training / DPO data into drico/dataset/
-unzip Data
+# 3) (Optional) download the training / DPO data into drico/dataset/
+huggingface-cli download guhyeon1225/DriCo --repo-type dataset --local-dir hf_data
+mkdir -p drico/dataset
+cp -r hf_data/Planner drico/dataset/planner
+cp -r hf_data/Actor drico/dataset/actor
+cp -r hf_data/Coordinator drico/dataset/coordinator
+cp -r hf_data/coordinator_dpo drico/dataset/coordinator_dpo
 
 # 5) Run evaluation
 cd drico
@@ -55,8 +66,95 @@ DriCo/
         └── coordinator_dpo/
 ```
 
-That's exactly the layout `eval_proposed.py --adapter_root out/` expects, so
+That's exactly the layout `eval_overcooked.py --adapter_root out/` expects, so
 step 5 just works.
+
+---
+
+## LLM-Overcooked Benchmark
+
+DriCo is evaluated on **LLM-Overcooked**, a language-oriented extension of
+[Overcooked-AI](https://github.com/HumanCompatibleAI/overcooked_ai) for
+long-horizon two-agent cooperation. The benchmark code lives in
+`lib/overcooked_ai/` (environment, layouts, utensils, recipes) and
+`drico/prompts/` (recipe texts and reference trajectories).
+
+### Setup
+
+```bash
+# from the repo root
+pip install -e lib/overcooked_ai     # installs the overcooked_ai_py package
+```
+
+### Agents, utensils and actions
+
+Two agents cooperate in a shared kitchen. In the default `new_env` layout they have split responsibilities:
+
+| Agent | Utensils it operates |
+| :---- | :------------------- |
+| **Chef** (player 1) | `pot` (cook), `oven` (bake), delivery |
+| **Assistant** (player 2) | `chopping_board` (cut), `blender` (stir), ingredient / dish dispensers |
+
+Agents act through text `ml_action`s, e.g.
+`pickup(carrot, ingredient_dispenser)`, `put_obj_in_utensil(pot0)`,
+`cook(pot0)`, `wait(3)`, `deliver_soup()`. Cooking, baking and stirring
+take 3 timesteps; a delivered dish gives reward 20.
+
+### Layouts
+
+Layout files are in `lib/overcooked_ai/overcooked_ai_py/data/layouts/`
+and are selected with `--layout`:
+
+| Layout | Description |
+| :----- | :---------- |
+| `new_env` (default) | Role-split kitchen; each agent can only reach its own utensils, so items are handed over via the counter |
+| `circuit_env` | Ring-shaped kitchen with a shared corridor; no utensil restriction per agent |
+| `open_env` | Small open kitchen; both agents can use every utensil |
+
+### Recipes and difficulty levels
+
+Recipes are plain-text files (`<level>_<name>.txt`) with ingredients and
+numbered cooking steps. The level is the filename prefix:
+
+| Level | Example dish | Steps | Train recipes (`prompts/recipe`) | Test recipes (`prompts/test/recipe`, unseen) |
+| :---: | :----------- | :---: | :---: | :---: |
+| L1 | baked / boiled single ingredient | 3 | 10 | 5 |
+| L2 | baked / boiled slices | 3 | 14 | 5 |
+| L3 | baked-vegetable soup | 4 | 10 | 5 |
+| L4 | sliced two-ingredient stew | 4 | 21 | 5 |
+| L5 | mashed two-ingredient patty | 5 | 15 | 5 |
+| L6 | three-ingredient patty | 6 | 13 | 5 |
+| | | | **83** | **30** |
+
+To add a recipe, put a new `<level>_<dish_name>.txt` in one of these
+folders (same format as the existing files) and make sure the dish exists in
+the layout's `recipes` table.
+
+### Metrics
+
+- **SR (success rate):** fraction of episodes where the ordered dish is delivered within the horizon (default `--horizon 120`).
+- **PC (progress completeness):** `completed_milestones / total_milestones`, where milestones are the recipe's cooking steps (`success ⇒ PC = 1.0`).
+- **Drift statistics:** how often the coordinator flags conflict, redundancy or loop, and how often refinement resolves it.
+
+### Running the benchmark
+
+```bash
+cd drico
+
+# Full test split (30 unseen recipes), all levels
+python eval_overcooked.py     --base_model   Qwen/Qwen2.5-7B-Instruct     --adapter_root out/     --layout       new_env     --recipe_split test     --episode      3     --statistics_save_dir data/eval_test
+
+# Only the hard levels, on another layout
+python eval_overcooked.py ... --layout circuit_env --levels 5-6
+
+# Ablation: no coordinator critique
+python eval_overcooked.py ... --use_critique False
+```
+
+Per-episode traces and `eval_summary_*.json` (SR / PC per recipe and per
+level, drift statistics) are written to `--statistics_save_dir`. See
+[Evaluation](#3-evaluation) for all flags and [Output files](#4-output-files)
+for the summary format.
 
 ---
 
@@ -89,7 +187,7 @@ The training/eval code lives in `drico/`. This README sits at the repo root.
 │   ├── train_planner_coordinator.py
 │   ├── train_actor.py
 │   ├── train_coordinator_dop.py
-│   ├── eval_proposed.py
+│   ├── eval_overcooked.py
 │   └── out/                        # default LoRA adapter output
 │       ├── planner/
 │       ├── actor/
@@ -163,7 +261,7 @@ Single CLI for the full Planner → Coordinator-Critique → Actor pipeline.
 ### 3.1 Basic — all LLMs, test split
 
 ```bash
-CUDA_VISIBLE_DEVICES=1 python eval_proposed.py \
+CUDA_VISIBLE_DEVICES=1 python eval_overcooked.py \
     --base_model            Qwen/Qwen2.5-7B-Instruct \
     --adapter_root          out/ \
     --layout                circuit_env \
@@ -186,7 +284,7 @@ Either player can be controlled from the CLI:
 
 ```bash
 # Chef = human, Assistant = LLM
-CUDA_VISIBLE_DEVICES=1 python eval_proposed.py \
+CUDA_VISIBLE_DEVICES=1 python eval_overcooked.py \
     --base_model          Qwen/Qwen2.5-7B-Instruct \
     --adapter_root        out/ \
     --layout              circuit_env \
@@ -259,16 +357,16 @@ it without any special-casing in LLM-side code).
 
 ```bash
 # Train-split recipes, level 1 only
-python eval_proposed.py ... --recipe_split train --levels 1
+python eval_overcooked.py ... --recipe_split train --levels 1
 
 # Both splits, just one recipe, human as Chef
-python eval_proposed.py ... \
+python eval_overcooked.py ... \
     --recipe_split both \
     --orders pea_soup \
     --human_player p1
 
 # Pure LLM eval, no critique, levels 2 through 4
-python eval_proposed.py ... \
+python eval_overcooked.py ... \
     --recipe_split test \
     --levels 2-4 \
     --use_critique False
@@ -325,7 +423,7 @@ python train_coordinator_dop.py \
     --coordinator_data_dir dataset/coordinator/
 
 # 2. Evaluate on test split — full LLM team
-CUDA_VISIBLE_DEVICES=1 python eval_proposed.py \
+CUDA_VISIBLE_DEVICES=1 python eval_overcooked.py \
     --base_model Qwen/Qwen2.5-7B-Instruct \
     --adapter_root out/ \
     --layout circuit_env \
@@ -333,7 +431,7 @@ CUDA_VISIBLE_DEVICES=1 python eval_proposed.py \
     --statistics_save_dir data/eval_test
 
 # 3. Same eval, but you play the Chef
-CUDA_VISIBLE_DEVICES=1 python eval_proposed.py \
+CUDA_VISIBLE_DEVICES=1 python eval_overcooked.py \
     --base_model Qwen/Qwen2.5-7B-Instruct \
     --adapter_root out/ \
     --layout circuit_env \
